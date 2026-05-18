@@ -65,7 +65,7 @@ const howItWorks = [
   {
     step: '02',
     title: 'Generate Documentation',
-    description: 'Gemini CLI spins up in the cloud and creates intelligent, browsable documentation from your code.',
+    description: 'Gemini 3.1 CLI spins up in a container and creates intelligent, browsable documentation from your code.',
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" strokeLinecap="round" strokeLinejoin="round"/>
@@ -85,7 +85,7 @@ const howItWorks = [
   {
     step: '04',
     title: 'Dispatch to Agent',
-    description: 'Choose the right agent for your task. They receive full context and execute with GitHub integration.',
+    description: 'Choose the right agent for your task. Powered by Gemini 3.1 with GitHub MCP for full repo access.',
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M13 10V3L4 14h7v7l9-11h-7z" strokeLinecap="round" strokeLinejoin="round"/>
@@ -112,12 +112,12 @@ const features = [
   },
   {
     title: 'MCP Connection',
-    description: 'Model Context Protocol support for advanced agent capabilities and tool usage.',
+    description: 'GitHub Model Context Protocol gives agents native access to repos, PRs, issues, and more.',
     icon: '🔌',
   },
   {
-    title: 'Cloud Execution',
-    description: 'All agents run in the cloud. No local setup, no CLI complexity, no IDE required.',
+    title: 'Containerized Cloud',
+    description: 'Each agent runs in an isolated container powered by Gemini 3.1. No local setup, no CLI complexity.',
     icon: '☁️',
   },
   {
@@ -165,7 +165,7 @@ const AgentsSection: React.FC = () => {
               The right agent for every task
             </h2>
             <p className="premium-section-description">
-              Each agent is powered by customizable markdown files that define their behavior, preferences, and project-specific context. You control how they work.
+              Each agent is powered by Gemini 3.1 and configurable markdown files that define their behavior, preferences, and project-specific context. You control how they work.
             </p>
           </div>
 

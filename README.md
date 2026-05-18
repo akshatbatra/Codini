@@ -1,25 +1,26 @@
-# Workspace
+# Codini
 
-**Cloud-Native Agentic Development Platform**
+**Cloud-Native Gemini Agent Swarm for Software Development**
 
-Workspace transforms software development into a spec-driven experience. Connect your repository, generate intelligent documentation, and dispatch specialized AI agents—all without touching a terminal or IDE.
+Codini dispatches containerized Gemini CLI agents powered by Gemini 3.1 with GitHub MCP and deep, agent-generated context. Built for PMs and engineers who want results—not terminal setup.
 
 ## 🚀 Overview
 
-Workspace is a cloud-native platform that enables developers to command, dispatch, and manage CLI agents in the cloud. It provides a seamless interface for AI-powered software development through specialized agents that handle different aspects of the development lifecycle.
+Codini is a cloud-native platform that spins up an agent swarm of containerized Gemini CLI instances, each running the Gemini 3.1 model. Agents connect to your GitHub repositories via the Model Context Protocol (MCP), browse and document your codebase, and execute spec-driven tasks—all without any local setup.
 
 ### Key Features
 
-- **🤖 Specialized AI Agents**: Four distinct agents for different development tasks
+- **🤖 Gemini 3.1 Agent Swarm**: Four specialized agents, each running Gemini 3.1 in isolated containers
   - **Designer**: Architecture and system design
   - **Implementor**: Code implementation and feature development
   - **Reviewer**: Code review and quality assurance
   - **Debugger**: Issue identification and debugging
 
-- **📚 Intelligent Documentation**: Automatic generation of project documentation from your repository
-- **☁️ Cloud-Native**: Run CLI agents in containerized cloud environments
+- **📚 Agent-Generated Deep Context**: Gemini CLI agents browse your repository and produce intelligent, browsable documentation automatically
+- **☁️ Containerized Cloud Execution**: Each agent runs in its own Docker container with full Gemini CLI integration
+- **🔗 GitHub MCP**: Model Context Protocol gives agents native access to repos, PRs, issues, and commits
 - **🔄 Spec-Driven Development**: Transform specifications into working code
-- **🎯 Context-Aware**: Agents understand your project structure and codebase
+- **🎯 Context-Aware**: Agents start with full project understanding—no wasted tokens on codebase comprehension
 
 ## 🏗️ Architecture
 
@@ -31,17 +32,19 @@ The platform consists of two main components:
 - Interactive workspace for managing agents and viewing documentation
 
 ### Backend (Agent Service)
-- Node.js/Express API wrapper for Gemini CLI
-- Docker containerization for isolated agent execution
-- MCP (Model Context Protocol) integration
+- Node.js/Express API orchestrating Gemini CLI containers
+- Each agent task spins up an isolated Docker container running Gemini CLI with the Gemini 3.1 model
+- GitHub MCP integration for repository operations (PRs, commits, issues)
+- Agent-generated documentation pipeline
 
-![Workspace Architecture](public/architecture.svg)
+![Codini Architecture](public/architecture.svg)
 
 ## 📋 Prerequisites
 
 - Node.js >= 22.12.0
 - npm or yarn
 - Docker (for Agent Service deployment)
+- Gemini API key (for Gemini 3.1 model access)
 
 ## 🛠️ Installation
 
@@ -90,7 +93,7 @@ workspace/
 ├── src/
 │   ├── components/          # React components
 │   │   ├── AgentsSection.tsx
-│   │   ├── Workspace.tsx
+│   │   ├── Codini.tsx
 │   │   ├── ContextPanel.tsx
 │   │   └── Hero.tsx
 │   ├── pages/              # Astro pages and API routes
@@ -132,8 +135,8 @@ workspace/
 ### Working with Agents
 
 1. **Connect Repository**: Link your GitHub repository to the platform
-2. **Generate Documentation**: Let Workspace analyze and document your codebase
-3. **Dispatch Agents**: Select an agent and provide task specifications
+2. **Generate Documentation**: Gemini 3.1 CLI spins up in a container and analyzes your codebase, producing browsable documentation
+3. **Dispatch Agents**: Select a specialized agent and provide task specifications
 4. **Monitor Progress**: Track agent execution in real-time
 5. **Review Results**: Examine generated code, reviews, or debugging insights
 
@@ -166,7 +169,7 @@ PORT=3000
 
 ### Agent Service Configuration
 
-Configure MCP settings in `agentcloud/mcp_settings.json`. Set Gemini authentication through `GEMINI_API_KEY`.
+Configure MCP settings in `agentcloud/mcp_settings.json`. Set Gemini authentication through `GEMINI_API_KEY`. The agent service uses the Gemini 3.1 model for all CLI agent executions.
 
 ## 🧪 Development
 
@@ -184,6 +187,7 @@ Configure MCP settings in `agentcloud/mcp_settings.json`. Set Gemini authenticat
 - **Frontend**: Astro, React 19, TypeScript
 - **Styling**: Tailwind CSS 4, DaisyUI
 - **Backend**: Node.js, Express
+- **AI Model**: Gemini 3.1 via Gemini CLI
 - **Documentation**: Astro Starlight, Marked
 - **Containerization**: Docker
 
@@ -207,4 +211,4 @@ For questions and support, please open an issue in the repository.
 
 ---
 
-Built with ❤️ using Astro and React
+Built with ❤️ using Astro, React, and Gemini 3.1

@@ -21,13 +21,13 @@ const Hero: React.FC = () => {
         <div className="premium-hero-content">
           <div style={{ maxWidth: '980px', margin: '0 auto', textAlign: 'center' }}>
             <div className="premium-eyebrow animate-fade-in-up" style={{ animationDelay: '0.1s' }}>
-              Cloud-Native Agentic Development
+              Powered by Gemini 3.1
             </div>
             <h1 className="premium-headline animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-              Command, dispatch, and manage CLI agents in the cloud
+              Your cloud-native Gemini agent swarm for software development
             </h1>
             <p className="premium-subheadline animate-fade-in-up" style={{ animationDelay: '0.3s', margin: '0 auto 0.6rem' }}>
-              Workspace transforms software development into a spec-driven experience. Connect your repository, generate intelligent documentation, and dispatch specialized AI agents—all without touching a terminal or IDE.
+              Dispatch containerized agents with GitHub MCP and deep, agent-generated context. Built for PMs and engineers who want results—not terminal setup.
             </p>
             
             <div className="animate-fade-in-up" style={{ animationDelay: '0.4s', display: 'flex', gap: '1.5rem', justifyContent: 'center', marginBottom: '4rem', flexWrap: 'wrap' }}>
@@ -120,7 +120,7 @@ const Hero: React.FC = () => {
                     Implement OAuth2 flow
                   </div>
                   <div style={{ fontSize: '0.9375rem', color: '#6e6e73' }}>
-                    Agent: Implementor
+                    Agent: Implementor · Gemini 3.1
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginTop: '0.75rem', fontSize: '0.875rem', color: '#86868b', flexWrap: 'wrap' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.375rem' }}>
@@ -138,9 +138,9 @@ const Hero: React.FC = () => {
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '1rem' }}>
                 {[
                   { icon: '📝', label: 'Spec-Driven', desc: 'Context-rich tasks' },
-                  { icon: '🤖', label: 'AI Agents', desc: 'Specialized execution' },
-                  { icon: '☁️', label: 'Cloud-Based', desc: 'No local setup' },
-                  { icon: '🔗', label: 'GitHub', desc: 'Direct integration' },
+                  { icon: '🤖', label: 'Gemini 3.1', desc: 'Latest model' },
+                  { icon: '☁️', label: 'Containerized', desc: 'Cloud agents' },
+                  { icon: '🔗', label: 'GitHub MCP', desc: 'Deep integration' },
                 ].map((item) => (
                   <div key={item.label} style={{ 
                     background: 'white',
@@ -186,9 +186,9 @@ const Hero: React.FC = () => {
                     <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
                 </div>
-                <div style={{ fontSize: '1.125rem', fontWeight: '600', color: '#1d1d1f', marginBottom: '0.5rem' }}>Smart Context</div>
-                <div style={{ fontSize: '1.5rem', fontWeight: '700', color: '#0071e3', marginBottom: '0.5rem' }}>Auto-Docs</div>
-                <div style={{ fontSize: '0.9375rem', color: '#6e6e73' }}>Generated documentation from your codebase</div>
+                <div style={{ fontSize: '1.125rem', fontWeight: '600', color: '#1d1d1f', marginBottom: '0.5rem' }}>Deep Context</div>
+                <div style={{ fontSize: '1.5rem', fontWeight: '700', color: '#0071e3', marginBottom: '0.5rem' }}>Agent-Generated</div>
+                <div style={{ fontSize: '0.9375rem', color: '#6e6e73' }}>Agents browse and document your codebase automatically</div>
               </div>
               <div style={{ textAlign: 'center' }}>
                 <div style={{ 
@@ -206,9 +206,9 @@ const Hero: React.FC = () => {
                     <path d="M13 10V3L4 14h7v7l9-11h-7z" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
                 </div>
-                <div style={{ fontSize: '1.125rem', fontWeight: '600', color: '#1d1d1f', marginBottom: '0.5rem' }}>Efficient Agents</div>
+                <div style={{ fontSize: '1.125rem', fontWeight: '600', color: '#1d1d1f', marginBottom: '0.5rem' }}>Gemini 3.1</div>
                 <div style={{ fontSize: '1.5rem', fontWeight: '700', color: '#0071e3', marginBottom: '0.5rem' }}>Max Context</div>
-                <div style={{ fontSize: '0.9375rem', color: '#6e6e73' }}>Agents start with full project understanding</div>
+                <div style={{ fontSize: '0.9375rem', color: '#6e6e73' }}>Latest model with massive context windows</div>
               </div>
               <div style={{ textAlign: 'center' }}>
                 <div style={{ 
@@ -226,9 +226,9 @@ const Hero: React.FC = () => {
                     <path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
                 </div>
-                <div style={{ fontSize: '1.125rem', fontWeight: '600', color: '#1d1d1f', marginBottom: '0.5rem' }}>No Setup</div>
-                <div style={{ fontSize: '1.5rem', fontWeight: '700', color: '#0071e3', marginBottom: '0.5rem' }}>Cloud-First</div>
-                <div style={{ fontSize: '0.9375rem', color: '#6e6e73' }}>PMs and developers work together seamlessly</div>
+                <div style={{ fontSize: '1.125rem', fontWeight: '600', color: '#1d1d1f', marginBottom: '0.5rem' }}>GitHub MCP</div>
+                <div style={{ fontSize: '1.5rem', fontWeight: '700', color: '#0071e3', marginBottom: '0.5rem' }}>Native Access</div>
+                <div style={{ fontSize: '0.9375rem', color: '#6e6e73' }}>Agents interact with repos, PRs, and issues directly</div>
               </div>
             </div>
           </div>
