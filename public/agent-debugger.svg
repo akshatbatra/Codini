@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" fill="none" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g-body" x1="100" y1="60" x2="412" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="50%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#198038"/>
+    </linearGradient>
+    <linearGradient id="g-core" x1="180" y1="180" x2="332" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#86EFAC"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="g-gem" x1="210" y1="210" x2="302" y2="302" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BBF7D0"/>
+      <stop offset="100%" stop-color="#86EFAC"/>
+    </linearGradient>
+    <linearGradient id="g-glow" x1="150" y1="150" x2="362" y2="362" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BBF7D0" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#F0FDF4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="220" fill="url(#g-glow)"/>
+  <polygon points="256,72 400,164 400,348 256,440 112,348 112,164" fill="url(#g-body)" stroke="#15803D" stroke-width="4"/>
+  <polygon points="256,120 364,196 364,316 256,392 148,316 148,196" fill="url(#g-core)" stroke="#16A34A" stroke-width="3"/>
+  <polygon points="256,165 318,212 318,300 256,347 194,300 194,212" fill="url(#g-gem)" stroke="#22C55E" stroke-width="2"/>
+  <text x="256" y="278" font-family="Consolas, monospace" font-size="44" font-weight="bold" fill="#14532D" text-anchor="middle" dominant-baseline="central">DBG</text>
+  <circle cx="256" cy="72" r="6" fill="#BBF7D0"/>
+  <circle cx="400" cy="164" r="5" fill="#86EFAC"/>
+  <circle cx="400" cy="348" r="5" fill="#86EFAC"/>
+  <circle cx="256" cy="440" r="6" fill="#BBF7D0"/>
+  <circle cx="112" cy="348" r="5" fill="#86EFAC"/>
+  <circle cx="112" cy="164" r="5" fill="#86EFAC"/>
+  <line x1="256" y1="72" x2="400" y2="164" stroke="#86EFAC" stroke-width="2" opacity="0.6"/>
+  <line x1="400" y1="164" x2="400" y2="348" stroke="#86EFAC" stroke-width="2" opacity="0.6"/>
+  <line x1="400" y1="348" x2="256" y2="440" stroke="#86EFAC" stroke-width="2" opacity="0.6"/>
+  <line x1="256" y1="440" x2="112" y2="348" stroke="#86EFAC" stroke-width="2" opacity="0.6"/>
+  <line x1="112" y1="348" x2="112" y2="164" stroke="#86EFAC" stroke-width="2" opacity="0.6"/>
+  <line x1="112" y1="164" x2="256" y2="72" stroke="#86EFAC" stroke-width="2" opacity="0.6"/>
+  <circle cx="256" cy="120" r="4" fill="#F0FDF4"/>
+  <circle cx="364" cy="196" r="3" fill="#F0FDF4"/>
+  <circle cx="364" cy="316" r="3" fill="#F0FDF4"/>
+  <circle cx="256" cy="392" r="4" fill="#F0FDF4"/>
+  <circle cx="148" cy="316" r="3" fill="#F0FDF4"/>
+  <circle cx="148" cy="196" r="3" fill="#F0FDF4"/>
+  <circle cx="180" cy="140" r="3" fill="#BBF7D0" opacity="0.8"/>
+  <circle cx="340" cy="370" r="2" fill="#BBF7D0" opacity="0.6"/>
+  <circle cx="370" cy="180" r="2" fill="#BBF7D0" opacity="0.5"/>
+  <circle cx="140" cy="340" r="2" fill="#BBF7D0" opacity="0.5"/>
+  <line x1="220" y1="160" x2="240" y2="180" stroke="white" stroke-width="3" opacity="0.3" stroke-linecap="round"/>
+  <line x1="295" y1="338" x2="310" y2="348" stroke="white" stroke-width="2" opacity="0.2" stroke-linecap="round"/>
+</svg>
